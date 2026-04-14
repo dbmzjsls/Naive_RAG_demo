@@ -1,0 +1,29 @@
+[project]
+name = "naive-rag-api"
+version = "0.1.0"
+description = "RAG document Q&A API using FastAPI and LangChain"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-multipart>=0.0.12",
+    "pydantic>=2.12.0",
+    "pydantic-settings>=2.10.0",
+    "python-dotenv>=1.0.0",
+    "langchain>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-huggingface>=1.2.0",
+    "langchain-openai>=0.2.0",
+    "pypdf>=6.10.0",
+    "sentence-transformers>=5.4.0",
+    "faiss-cpu>=1.9.0",
+    "httpx>=0.28.0",
+    "huggingface-hub>=0.33.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.0",
+    "pytest-asyncio>=0.24.0",
+    "httpx>=0.28.0",
+]
